@@ -1,0 +1,5 @@
+Invoice
+
+Customer: Alice
+Amount: $320
+Date: June 122026

@@ -1,0 +1,7 @@
+Subject: Booking confirmation
+
+Booked hotel for Alice.
+
+Paid $320
+
+June 10 2026
